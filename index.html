@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersecurity Pledge | T.EN</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-mark">T.EN</div>
+      <div>
+        <h1>Cybersecurity Awareness Month</h1>
+        <p>Think. Verify. Protect.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-content">
+        <span class="badge">Cyber Pledge 2026</span>
+        <h2>Take the Cybersecurity Pledge</h2>
+        <p>
+          Cybersecurity is everyone’s responsibility. Read the pledge, confirm your commitment,
+          and download your certificate to share on Viva Engage.
+        </p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card pledge-card">
+        <h3>My Cyber Pledge</h3>
+        <ul class="pledge-list">
+          <li>I will think before clicking links, attachments, or QR codes.</li>
+          <li>I will verify suspicious requests, especially urgent payment or password requests.</li>
+          <li>I will never share my password, OTP, or MFA approval with anyone.</li>
+          <li>I will use strong, unique passwords and protect my accounts with MFA.</li>
+          <li>I will report suspicious emails using the approved reporting channel.</li>
+          <li>I will protect company, client, and personal data with care.</li>
+          <li>I will Be Part of the Solution by helping build a stronger cyber culture.</li>
+        </ul>
+
+        <label class="consent-box">
+          <input type="checkbox" id="pledgeConsent" />
+          <span>I have read and agree to follow the Cybersecurity Pledge.</span>
+        </label>
+      </div>
+
+      <div class="card form-card">
+        <h3>Generate Certificate</h3>
+        <p class="small-text">Enter your name exactly as you want it to appear on the certificate.</p>
+
+        <label for="employeeName">Full Name</label>
+        <input type="text" id="employeeName" placeholder="Enter your full name" />
+
+        <label for="employeeOC">Operating Center / Team</label>
+        <input type="text" id="employeeOC" placeholder="Example: India OC / Digital Team" />
+
+        <button id="generateBtn" disabled>Generate Certificate</button>
+        <button id="downloadBtn" class="secondary" disabled>Download Certificate</button>
+        <p id="message" class="message"></p>
+      </div>
+    </section>
+
+    <section class="certificate-wrap">
+      <div id="certificate" class="certificate hidden">
+        <div class="cert-border">
+          <div class="cert-header">
+            <div class="cert-logo">T.EN</div>
+            <p>Cybersecurity Awareness Month 2026</p>
+          </div>
+
+          <h2>Certificate of Cyber Pledge</h2>
+          <p class="presented">This certificate is proudly presented to</p>
+          <h3 id="certName">Employee Name</h3>
+          <p id="certOC" class="cert-oc">Operating Center / Team</p>
+
+          <p class="cert-text">
+            for taking the Cybersecurity Pledge and committing to think before clicking,
+            verify suspicious requests, protect information, and help strengthen our collective cyber resilience.
+          </p>
+
+          <div class="cert-footer">
+            <div>
+              <strong id="certDate">Date</strong>
+              <span>Date of Pledge</span>
+            </div>
+            <div>
+              <strong>Be Part of the Solution</strong>
+              <span>#CyberAwarenessMonth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Share your certificate on Viva Engage using <strong>#CyberPledge</strong> and <strong>#BePartOfTheSolution</strong></p>
+  </footer>
+</body>
+</html>
